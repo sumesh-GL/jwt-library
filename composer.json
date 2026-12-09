@@ -1,6 +1,6 @@
 {
-    "name": "web-token/jwt-library",
-    "description": "JWT library",
+    "name": "magento/magento-jwt-library",
+    "description": "JWT library (web-token/jwt-library 3.4 with security fixes backported for PHP 8.1)",
     "type": "library",
     "license": "MIT",
     "keywords": [
@@ -54,7 +54,8 @@
         "symfony/polyfill-mbstring": "^1.12"
     },
     "conflict": {
-        "spomky-labs/jose": "*"
+        "spomky-labs/jose": "*",
+        "web-token/jwt-framework": "*"
     },
     "suggest": {
         "ext-openssl": "For key management (creation, optimization, etc.) and some algorithms (AES, RSA, ECDSA, etc.)",
